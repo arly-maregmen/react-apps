@@ -1,0 +1,61 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #fff9f9;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  text-align: center;
+}
+
+.add-form, .card {
+  background: white;
+  border-radius: 12px;
+  padding: 15px;
+  margin: 10px auto;
+  box-shadow: 0 0 10px #ddd;
+  max-width: 400px;
+}
+
+input, textarea, select {
+  width: 90%;
+  margin: 5px;
+  padding: 8px;
+}
+
+button {
+  background: pink;
+  border: none;
+  padding: 8px 12px;
+  margin: 5px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ff7eb9;
+}
+
+.product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.low-stock {
+  border: 2px solid red;
+  background: #ffe6e6;
+}
+
+.total-display {
+  background: #fff0f6;
+  padding: 15px;
+  margin-top: 20px;
+  border-radius: 10px;
+}
